@@ -17,14 +17,14 @@
     "node": ">=20.9.0"
   },
   "dependencies": {
-    "@mastra/core": "^0.23.3",
-    "@mastra/deployer-vercel": "^0.12.16",
-    "@mastra/evals": "^0.14.2",
+    "@mastra/core": "latest",
+    "@mastra/deployer-vercel": "latest",
+    "@mastra/evals": "latest",
     "@mastra/libsql": "^0.15.2",
-    "@mastra/loggers": "^0.10.18",
-    "@mastra/memory": "^0.15.10",
-    "axios": "^1.13.1",
-    "zod": "^4.1.12"
+    "@mastra/loggers": "latest",
+    "@mastra/memory": "^0.0.1",
+    "axios": "latest",
+    "zod": "latest"
   },
   "devDependencies": {
     "@types/node": "^24.10.0",
