@@ -3,7 +3,6 @@
 
 import { Mastra } from '@mastra/core/mastra';
 import { PinoLogger } from '@mastra/loggers';
-import { VercelDeployer } from "@mastra/deployer-vercel";
 
 
 // Import only agent
@@ -27,5 +26,4 @@ export const mastra = new Mastra({
     observability: {
         default: { enabled: true }, 
     },
-    deployer: new VercelDeployer(),
 });

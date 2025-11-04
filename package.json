@@ -18,7 +18,6 @@
   },
   "dependencies": {
     "@mastra/core": "latest",
-    "@mastra/deployer-vercel": "latest",
     "@mastra/evals": "latest",
     "@mastra/libsql": "^0.15.2",
     "@mastra/loggers": "latest",
